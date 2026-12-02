@@ -2,9 +2,9 @@
 
 A full-stack e-commerce web app with role-based access (Admin, Sales Person, User), Cloudinary image uploads, Razorpay test payments, and live deployment.
 
-- **Live Frontend (Vercel):** <your-vercel-url>
-- **Live Backend (Render):** <your-render-url>
-- **GitHub Repository:** https://github.com/<username>/ecommerce-platform
+- **Live Frontend (Vercel):** <https://e-commerce-steel-sigma.vercel.app>
+- **Live Backend (Render):** <https://backend-8smf.onrender.com>
+- **GitHub Repository:** <https://github.com/sruthi28021998/e-commerce.git>
 
 > Note: the backend is on Render's free tier, so the first request after inactivity can take 30–60 seconds to wake up.
 

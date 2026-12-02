@@ -38,10 +38,10 @@ A full-stack e-commerce web app with role-based access (Admin, Sales Person, Use
 
 ## Screenshots
 
-![Home](screenshots/home.png)
-![Orders](screenshots/orders.png)
-![Admin Dashboard](screenshots/admin.png)
-![Cart](screenshots/cart.png)
+- [Home – Product Grid](screenshots/home.png)
+- [User Orders](screenshots/orders.png)
+- [Admin Dashboard](screenshots/admin.png)
+- [Cart](screenshots/cart.png)
 ---
 
 ## Roles & Permissions
